@@ -10,9 +10,6 @@ Tronton Route Lab combines OpenRouteService (ORS), Leaflet, a transparent route-
 
 > **Safety and scope:** This is a decision-support prototype, not certified navigation, legal clearance, real-time traffic monitoring or a dispatch approval system. The demo map, nodes, distances, speeds, restriction values, costs and vehicle specifications are fictional. Live ORS routing depends on available OpenStreetMap restriction data and is not proof of safe or lawful passage. Verify vehicle specifications, gross weight, axle loads, road classes, bridge restrictions, turning radius, roadworks, access times, weather and local rules independently before dispatch. Never operate a truck from the demo map.
 
-## Screenshots
-
-Captured from the running production application with Playwright and Chromium. The default demo map is a real interactive Leaflet map rendered from a synthetic graph, not an AI-generated screenshot or a real road map.
 
 ### Route planner
 
