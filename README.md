@@ -33,6 +33,27 @@ Tronton Route Lab combines OpenRouteService (ORS), Leaflet, a transparent route-
 
 </details>
 
+## Live API Showcase
+
+The following screenshots demonstrate the application
+using configured OpenRouteService and OpenAI APIs.
+
+### Live HGV Routing
+
+![Live ORS Routing](docs/screenshots/08-live-ors-routing.png)
+
+### Live Route Comparison
+
+![Live Route Comparison](docs/screenshots/09-live-route-comparison.png)
+
+### AI-Assisted Route Insights
+
+![AI Insights](docs/screenshots/10-live-ai-insights.png)
+
+> Route results depend on available map data and
+> configured vehicle parameters. AI-generated insights
+> are intended for decision support, not dispatch approval.
+
 ## Features
 
 | Capability | Implementation |
